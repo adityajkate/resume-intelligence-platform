@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Backend runtime storage
+backend/storage/uploads/*
+backend/storage/vectors/*
+!backend/storage/uploads/.gitkeep
+!backend/storage/vectors/.gitkeep
+
+# Node
+node_modules/
+dist/
+.npm/
+coverage/
+
+# IDE / OS
+.DS_Store
+.idea/
+.vscode/
+*.log
